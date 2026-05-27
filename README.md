@@ -1,28 +1,50 @@
-# Olá, mundo! Meu nome é Arthur Targino 👋
+# Olá, eu sou Arthur Oliveira Santana 👋
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Full_Stack-Developer-blue?style=for-the-badge" alt="Full Stack Developer">
-  <img src="https://img.shields.io/badge/Brasília-DF-green?style=for-the-badge" alt="Location">
-</p>
+Sou um **Desenvolvedor Full Stack** apaixonado por criar aplicações web modernas, sistemas escaláveis e automações inteligentes. Com sólida experiência no ciclo de vida de desenvolvimento de software, foco em entregar soluções que unem performance, excelente experiência do usuário (UX) e escalabilidade.
 
-Sou um **Desenvolvedor Full Stack** focado em criar aplicações web escaláveis, sistemas corporativos e automações inteligentes. Tenho experiência prática trabalhando com padrões de alta governança e arquiteturas modernas.
+Atualmente, atuo na **Vitallity**, onde desenvolvo plataformas corporativas e otimizo processos internos. Tenho um background técnico que inclui passagens pela **Presidência da República** (atuando na plataforma Escola Federativa) e experiências com ambientes remotos e ágeis.
 
 ---
 
-## 🛠 Tecnologias Principais
+## 🛠 Tecnologias e Ferramentas
 
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Frontend** | React, Next.js, TypeScript, Vue.js, Tailwind CSS |
-| **Backend** | Node.js, Python, Firebase, REST APIs |
-| **Banco de Dados** | PostgreSQL, MySQL, Firestore |
-| **Ferramentas** | Git, Docker, Linux, Vercel |
+### Frontend
+- **Linguagens:** JavaScript, TypeScript
+- **Frameworks/Bibliotecas:** React.js, Next.js, Vue.js
+- **Estilização:** CSS3, Tailwind CSS
+
+### Backend & Banco de Dados
+- **Runtime/Linguagens:** Node.js, Python
+- **Banco de Dados:** PostgreSQL, MySQL, Firebase (Firestore)
+- **APIs:** REST, Integrações, Automação
+
+### Ferramentas & Outros
+- **Versionamento:** Git, GitHub
+- **Infraestrutura/Ambiente:** Docker, Linux, Vercel
+- **Conceitos:** Arquitetura de Sistemas, SEO, UI/UX, Inteligência Artificial
 
 ---
 
-## 📬 Contato
-- [LinkedIn](https://www.linkedin.com/in/arthuroliveirasantana/)
-- GitHub: @ArthurTargino
+## 🚀 Projetos em Destaque
+
+### [Plataforma LMS Corporativa Multiempresa](link-para-seu-projeto)
+*Sistema de gestão de aprendizagem focado em conformidade e qualidade.*
+*   **Tech Stack:** Next.js 15, React 19, TypeScript, Firebase, Tailwind CSS, Shadcn UI, Genkit AI, Recharts, Zod.
+
+*(Você pode adicionar outros projetos aqui seguindo o mesmo padrão)*
 
 ---
-*Open to work & interesting projects.*
+
+## 📈 Estatísticas
+
+![Seu GitHub Stats](https://github-readme-stats.vercel.app/api?username=ArthurTargino&show_icons=true&theme=radical)
+
+---
+
+## 📬 Vamos conversar?
+
+*   **LinkedIn:** [linkedin.com/in/arthuroliveirasantana/](https://linkedin.com/in/arthuroliveirasantana/)
+*   **Localização:** Brasília, DF - Brasil
+*   **Idiomas:** Português (Nativo), Inglês (Avançado)
+
+*Sempre aberto a desafios técnicos, colaborações em projetos open source e discussões sobre arquitetura de software.*
