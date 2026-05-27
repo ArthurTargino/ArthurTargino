@@ -1,4 +1,4 @@
-# Olá, mundo! Eu sou Arthur Oliveira Santana 👋
+# Olá, mundo! Eu sou Arthur Targino 👋
 
 <p align="left">
   <img src="https://img.shields.io/badge/Full_Stack-Developer-blue?style=for-the-badge" alt="Full Stack Developer">
