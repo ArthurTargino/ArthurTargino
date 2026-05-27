@@ -1,4 +1,4 @@
-# Olá, mundo! Eu sou Arthur Targino 👋
+# Olá, mundo! Meu nome é Arthur Targino 👋
 
 <p align="left">
   <img src="https://img.shields.io/badge/Full_Stack-Developer-blue?style=for-the-badge" alt="Full Stack Developer">
@@ -17,13 +17,6 @@ Sou um **Desenvolvedor Full Stack** focado em criar aplicações web escaláveis
 | **Backend** | Node.js, Python, Firebase, REST APIs |
 | **Banco de Dados** | PostgreSQL, MySQL, Firestore |
 | **Ferramentas** | Git, Docker, Linux, Vercel |
-
----
-
-## 🚀 Experiência e Destaques
-*   **Vitallity (2026-Atual):** Desenvolvimento de plataforma LMS corporativa e otimização de processos internos.
-*   **Presidência da República:** Atuação na plataforma *Escola Federativa* seguindo padrões GOV.BR.
-*   **Projetos:** Foco em soluções como sistemas LMS multiempresa utilizando tecnologias como Next.js 15 e IA (Genkit).
 
 ---
 
