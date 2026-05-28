@@ -37,8 +37,7 @@ Atualmente, atuo na **Vitallity**, onde desenvolvo plataformas corporativas e ot
 
 ## 📈 Estatísticas
 
-![Seu GitHub Stats](https://github-readme-stats.vercel.app/api?username=ArthurTargino&show_icons=true&theme=radical)
-
+![ArthurTargino's GitHub stats](https://github-readme-stats.vercel.app/api?username=ArthurTargino&show_icons=true&theme=radical&include_all_commits=true&count_private=true)
 ---
 
 ## 📬 Vamos conversar?
