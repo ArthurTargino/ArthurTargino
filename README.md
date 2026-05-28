@@ -1,49 +1,59 @@
-# Olá, eu sou Arthur Oliveira Santana 👋
+<div align="center">
+  <h1>Olá, mundo! Sou Arthur Oliveira Santana 👋</h1>
+  <p><strong>Full Stack Developer | Apaixonado por transformar desafios complexos em soluções digitais.</strong></p>
+  
+  <br>
 
-Sou um **Desenvolvedor Full Stack** apaixonado por criar aplicações web modernas, sistemas escaláveis e automações inteligentes. Com sólida experiência no ciclo de vida de desenvolvimento de software, foco em entregar soluções que unem performance, excelente experiência do usuário (UX) e escalabilidade.
-
-Atualmente, atuo na **Vitallity**, onde desenvolvo plataformas corporativas e otimizo processos internos. Tenho um background técnico que inclui passagens pela **Presidência da República** (atuando na plataforma Escola Federativa) e experiências com ambientes remotos e ágeis.
-
----
-
-## 🛠 Tecnologias e Ferramentas
-
-### Frontend
-- **Linguagens:** JavaScript, TypeScript
-- **Frameworks/Bibliotecas:** React.js, Next.js, Vue.js
-- **Estilização:** CSS3, Tailwind CSS
-
-### Backend & Banco de Dados
-- **Runtime/Linguagens:** Node.js, Python
-- **Banco de Dados:** PostgreSQL, MySQL, Firebase (Firestore)
-- **APIs:** REST, Integrações, Automação
-
-### Ferramentas & Outros
-- **Versionamento:** Git, GitHub
-- **Infraestrutura/Ambiente:** Docker, Linux, Vercel
-- **Conceitos:** Arquitetura de Sistemas, SEO, UI/UX, Inteligência Artificial
+  <a href="https://www.linkedin.com/in/arthuroliveirasantana/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:seu-email@exemplo.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</div>
 
 ---
 
-## 🚀 Projetos em Destaque
+## 🚀 Sobre Mim
+Desenvolvedor Full Stack com experiência prática em todo o ciclo de vida de aplicações, desde a arquitetura de sistemas até o deploy. Minha trajetória inclui passagens marcantes pela **Presidência da República** (plataforma Escola Federativa) e projetos corporativos de alto impacto na **Vitallity**. 
 
-### [Plataforma LMS Corporativa Multiempresa](link-para-seu-projeto)
-*Sistema de gestão de aprendizagem focado em conformidade e qualidade.*
-*   **Tech Stack:** Next.js 15, React 19, TypeScript, Firebase, Tailwind CSS, Shadcn UI, Genkit AI, Recharts, Zod.
-
-*(Você pode adicionar outros projetos aqui seguindo o mesmo padrão)*
+Acredito em código limpo, escalável e focado na experiência do usuário final. Estou constantemente explorando novas fronteiras, como a integração de **IA (Genkit)** em sistemas corporativos para automatizar e otimizar processos.
 
 ---
 
-## 📈 Estatísticas
+## 🛠 Tech Stack
+*Aqui estão as tecnologias com as quais trabalho diariamente:*
 
-![ArthurTargino's GitHub stats](https://github-readme-stats.vercel.app/api?username=ArthurTargino&show_icons=true&theme=radical&include_all_commits=true&count_private=true)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,nodejs,python,postgresql,firebase,docker,git,linux" />
+</div>
+
 ---
 
-## 📬 Vamos conversar?
+## 📈 Projetos em Destaque
 
-*   **LinkedIn:** [linkedin.com/in/arthuroliveirasantana/](https://linkedin.com/in/arthuroliveirasantana/)
-*   **Localização:** Brasília, DF - Brasil
-*   **Idiomas:** Português (Nativo), Inglês (Avançado)
+*   **[Nome do seu melhor projeto]** | *Breve descrição do valor gerado pelo projeto.*
+    *   *Tecnologias:* Next.js 15, TypeScript, Firebase, Genkit AI.
+    *   [🔗 Link do Repositório](#)
 
-*Sempre aberto a desafios técnicos, colaborações em projetos open source e discussões sobre arquitetura de software.*
+*   **[Nome de outro projeto relevante]** | *Destaque o problema que você resolveu aqui.*
+    *   *Tecnologias:* Vue.js, Python, PostgreSQL.
+    *   [🔗 Link do Repositório](#)
+
+---
+
+## 📊 Estatísticas
+*(Dica: Se o card ainda não carregar, aguarde alguns minutos, o GitHub atualiza em tempo real conforme você posta seus códigos!)*
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ArthurTargino&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas GitHub" />
+</div>
+
+---
+
+## 🎯 Objetivo Profissional
+Sempre em busca de desafios que exijam criatividade técnica e contribuam para o crescimento de produtos inovadores. Aberto a conexões, trocas de conhecimento e oportunidades que alinhem tecnologia com impacto real nos negócios.
+
+<div align="center">
+  <p><em>Brasília, DF | Disponível para novos desafios.</em></p>
+</div>
